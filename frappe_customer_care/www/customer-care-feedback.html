@@ -1,0 +1,15 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<div class="customer-feedback-page">
+  <div class="feedback-shell">
+    <h1>{{ _("How was your experience?") }}</h1>
+    <p class="text-muted">{{ _("Your feedback helps us serve you better.") }}</p>
+    <div class="feedback-score-grid" id="feedback-score-grid"></div>
+    <textarea class="form-control mt-3" id="feedback-comment" rows="4" placeholder="{{ _('Anything you would like us to know?') }}"></textarea>
+    <button class="btn btn-primary btn-block mt-3" id="feedback-submit">{{ _("Submit Feedback") }}</button>
+    <div class="text-muted mt-3" id="feedback-status"></div>
+  </div>
+</div>
+{% endblock %}
+

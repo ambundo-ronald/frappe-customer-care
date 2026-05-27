@@ -1,0 +1,18 @@
+[project]
+name = "frappe_customer_care"
+version = "0.0.1"
+description = "Customer care automation for Frappe, ERPNext CRM, Callyzer, and WhatsApp."
+authors = [
+  { name = "Norwa Africa" }
+]
+dependencies = []
+requires-python = ">=3.10"
+readme = "README.md"
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.frappe]
+app_name = "frappe_customer_care"
+

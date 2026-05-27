@@ -1,0 +1,24 @@
+.customer-feedback-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.feedback-shell {
+  width: 100%;
+  max-width: 460px;
+}
+
+.feedback-score-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.feedback-score {
+  min-height: 44px;
+}
+

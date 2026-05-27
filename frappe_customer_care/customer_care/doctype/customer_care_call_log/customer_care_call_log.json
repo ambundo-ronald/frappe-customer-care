@@ -1,0 +1,84 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "callyzer_call_id",
+    "contact",
+    "phone",
+    "direction",
+    "status",
+    "started_at",
+    "duration_seconds",
+    "agent_phone",
+    "recording_url"
+  ],
+  "fields": [
+    {
+      "fieldname": "callyzer_call_id",
+      "fieldtype": "Data",
+      "label": "Callyzer Call ID"
+    },
+    {
+      "fieldname": "contact",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Contact",
+      "options": "Customer Care Contact"
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Phone",
+      "in_list_view": 1,
+      "label": "Phone"
+    },
+    {
+      "fieldname": "direction",
+      "fieldtype": "Select",
+      "label": "Direction",
+      "options": "Inbound\nOutbound"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Status"
+    },
+    {
+      "fieldname": "started_at",
+      "fieldtype": "Datetime",
+      "in_list_view": 1,
+      "label": "Started At"
+    },
+    {
+      "fieldname": "duration_seconds",
+      "fieldtype": "Int",
+      "label": "Duration Seconds"
+    },
+    {
+      "fieldname": "agent_phone",
+      "fieldtype": "Phone",
+      "label": "Agent Phone"
+    },
+    {
+      "fieldname": "recording_url",
+      "fieldtype": "Data",
+      "label": "Recording URL"
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Call Log",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"create": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent", "share": 1, "write": 1},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "started_at",
+  "sort_order": "DESC"
+}

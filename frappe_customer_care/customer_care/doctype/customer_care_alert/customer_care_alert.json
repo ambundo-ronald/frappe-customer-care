@@ -1,0 +1,29 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["contact", "assigned_to", "alert_type", "status", "message", "due_at"],
+  "fields": [
+    {"fieldname": "contact", "fieldtype": "Link", "in_list_view": 1, "label": "Contact", "options": "Customer Care Contact"},
+    {"fieldname": "assigned_to", "fieldtype": "Link", "in_list_view": 1, "label": "Assigned To", "options": "User"},
+    {"fieldname": "alert_type", "fieldtype": "Select", "in_list_view": 1, "label": "Alert Type", "options": "Call Due\nProject Completed\nFeedback Due\nPoor Feedback\nMissed Call\nCustomer Risk\nRepeat Purchase\nContract Renewal\nContract Review\nSLA Warning\nSLA Breach"},
+    {"default": "Open", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Open\nClosed"},
+    {"fieldname": "message", "fieldtype": "Small Text", "label": "Message"},
+    {"fieldname": "due_at", "fieldtype": "Datetime", "label": "Due At"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Alert",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"create": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent", "share": 1, "write": 1},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

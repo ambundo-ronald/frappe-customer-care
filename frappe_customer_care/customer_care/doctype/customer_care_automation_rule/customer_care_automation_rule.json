@@ -1,0 +1,30 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["enabled", "rule_name", "event", "priority", "conditions", "actions"],
+  "fields": [
+    {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "label": "Enabled"},
+    {"fieldname": "rule_name", "fieldtype": "Data", "in_list_view": 1, "label": "Rule Name", "reqd": 1},
+    {"fieldname": "event", "fieldtype": "Select", "in_list_view": 1, "label": "Event", "options": "Invoice Submitted\nLow NPS\nLow CSAT\nContract Expiring\nMissed Call\nSLA Breached\nRecurring Sale Due", "reqd": 1},
+    {"default": "10", "fieldname": "priority", "fieldtype": "Int", "in_list_view": 1, "label": "Priority"},
+    {"fieldname": "conditions", "fieldtype": "Table", "label": "Conditions", "options": "Customer Care Automation Condition"},
+    {"fieldname": "actions", "fieldtype": "Table", "label": "Actions", "options": "Customer Care Automation Action"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Automation Rule",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "priority",
+  "sort_order": "ASC",
+  "title_field": "rule_name"
+}
+

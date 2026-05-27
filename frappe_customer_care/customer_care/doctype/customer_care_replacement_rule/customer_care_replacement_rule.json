@@ -1,0 +1,32 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["enabled", "rule_name", "item_code", "item_group", "replacement_period_days", "notify_before_days", "suggested_items"],
+  "fields": [
+    {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "label": "Enabled"},
+    {"fieldname": "rule_name", "fieldtype": "Data", "in_list_view": 1, "label": "Rule Name", "reqd": 1},
+    {"fieldname": "item_code", "fieldtype": "Link", "in_list_view": 1, "label": "Item Code", "options": "Item"},
+    {"fieldname": "item_group", "fieldtype": "Link", "in_list_view": 1, "label": "Item Group", "options": "Item Group"},
+    {"default": "90", "fieldname": "replacement_period_days", "fieldtype": "Int", "in_list_view": 1, "label": "Replacement Period Days"},
+    {"default": "14", "fieldname": "notify_before_days", "fieldtype": "Int", "label": "Notify Before Days"},
+    {"fieldname": "suggested_items", "fieldtype": "Table", "label": "Bundle / Suggested Items", "options": "Customer Care Replacement Rule Item"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Replacement Rule",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent"},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "title_field": "rule_name"
+}
+

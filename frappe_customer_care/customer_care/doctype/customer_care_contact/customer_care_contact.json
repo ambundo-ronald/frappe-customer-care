@@ -1,0 +1,216 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "customer_name",
+    "customer",
+    "lead",
+    "contact_section",
+    "phone",
+    "mobile_no",
+    "whatsapp_no",
+    "preference_section",
+    "allow_whatsapp_reminders",
+    "allow_sms_reminders",
+    "preferred_channel",
+    "opt_out_reason",
+    "call_section",
+    "call_status",
+    "last_call_at",
+    "last_call_status",
+    "mood_section",
+    "mood",
+    "risk_score",
+    "source_section",
+    "source_doctype",
+    "source_name"
+  ],
+  "fields": [
+    {
+      "fieldname": "customer_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Customer Name",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "lead",
+      "fieldtype": "Link",
+      "label": "Lead",
+      "options": "Lead"
+    },
+    {
+      "fieldname": "contact_section",
+      "fieldtype": "Section Break",
+      "label": "Contact"
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Phone",
+      "label": "Phone"
+    },
+    {
+      "fieldname": "mobile_no",
+      "fieldtype": "Phone",
+      "in_list_view": 1,
+      "label": "Mobile No"
+    },
+    {
+      "fieldname": "whatsapp_no",
+      "fieldtype": "Phone",
+      "label": "WhatsApp No"
+    },
+    {
+      "fieldname": "preference_section",
+      "fieldtype": "Section Break",
+      "label": "Reminder Preferences"
+    },
+    {
+      "default": "1",
+      "fieldname": "allow_whatsapp_reminders",
+      "fieldtype": "Check",
+      "label": "Allow WhatsApp Reminders"
+    },
+    {
+      "default": "1",
+      "fieldname": "allow_sms_reminders",
+      "fieldtype": "Check",
+      "label": "Allow SMS Reminders"
+    },
+    {
+      "default": "WhatsApp",
+      "fieldname": "preferred_channel",
+      "fieldtype": "Select",
+      "label": "Preferred Channel",
+      "options": "WhatsApp\nSMS\nBoth\nInternal Only"
+    },
+    {
+      "fieldname": "opt_out_reason",
+      "fieldtype": "Small Text",
+      "label": "Opt-Out Reason"
+    },
+    {
+      "fieldname": "call_section",
+      "fieldtype": "Section Break",
+      "label": "Call Tracking"
+    },
+    {
+      "default": "Not Called",
+      "fieldname": "call_status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Call Status",
+      "options": "Not Called\nCall Initiated\nCall Attempted\nCalled"
+    },
+    {
+      "fieldname": "last_call_at",
+      "fieldtype": "Datetime",
+      "label": "Last Call At"
+    },
+    {
+      "fieldname": "last_call_status",
+      "fieldtype": "Data",
+      "label": "Last Call Status"
+    },
+    {
+      "fieldname": "mood_section",
+      "fieldtype": "Section Break",
+      "label": "Mood"
+    },
+    {
+      "fieldname": "mood",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Mood",
+      "options": "Happy\nNeutral\nAt Risk\nNeeds Attention"
+    },
+    {
+      "fieldname": "risk_score",
+      "fieldtype": "Int",
+      "in_list_view": 1,
+      "label": "Risk Score",
+      "read_only": 1
+    },
+    {
+      "fieldname": "source_section",
+      "fieldtype": "Section Break",
+      "label": "Source"
+    },
+    {
+      "fieldname": "source_doctype",
+      "fieldtype": "Data",
+      "label": "Source DocType",
+      "read_only": 1
+    },
+    {
+      "fieldname": "source_name",
+      "fieldtype": "Dynamic Link",
+      "label": "Source Name",
+      "options": "source_doctype",
+      "read_only": 1
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Contact",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Customer Care Agent",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Customer Care Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Customer Care Viewer"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "title_field": "customer_name"
+}

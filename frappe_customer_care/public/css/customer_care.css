@@ -1,0 +1,26 @@
+.cc-panel {
+  padding: 12px 0;
+}
+
+.cc-panel-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cc-timeline-item {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cc-timeline-type {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.cc-message {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color);
+}

@@ -1,0 +1,311 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "callyzer_section",
+    "enable_callyzer_sync",
+    "callyzer_api_base_url",
+    "callyzer_api_key",
+    "callyzer_webhook_secret",
+    "callyzer_sync_lookback_days",
+    "call_due_after_days",
+    "whatsapp_section",
+    "thank_you_message",
+    "csat_form_url",
+    "nps_form_url",
+    "journey_section",
+    "csat_after_days",
+    "nps_after_days",
+    "recurring_sale_section",
+    "enable_recurring_sale_prompt",
+    "enable_recurring_sale_reminders",
+    "public_response_base_url",
+    "renewal_token_expiry_days",
+    "remind_me_later_days",
+    "default_recurring_notification_channel",
+    "create_quotation_on_yes_response",
+    "copy_source_invoice_taxes",
+    "copy_source_invoice_pricing",
+    "default_sales_user",
+    "recurring_sale_default_period_days",
+    "recurring_sale_default_notify_before_days",
+    "recurring_sale_message",
+    "renewal_sequence",
+    "service_contract_section",
+    "enable_service_contract_reminders",
+    "service_contract_default_notice_days",
+    "service_contract_default_review_days",
+    "service_contract_message",
+    "default_service_contract_owner",
+    "sla_section",
+    "enable_sla_tracking",
+    "default_sla_response_hours",
+    "default_sla_resolution_hours",
+    "sla_warning_before_hours"
+  ],
+  "fields": [
+    {
+      "fieldname": "callyzer_section",
+      "fieldtype": "Section Break",
+      "label": "Callyzer"
+    },
+    {
+      "default": "0",
+      "fieldname": "enable_callyzer_sync",
+      "fieldtype": "Check",
+      "label": "Enable Callyzer Sync"
+    },
+    {
+      "fieldname": "callyzer_api_base_url",
+      "fieldtype": "Data",
+      "label": "Callyzer API Base URL"
+    },
+    {
+      "fieldname": "callyzer_api_key",
+      "fieldtype": "Password",
+      "label": "Callyzer API Key"
+    },
+    {
+      "fieldname": "callyzer_webhook_secret",
+      "fieldtype": "Password",
+      "label": "Callyzer Webhook Secret"
+    },
+    {
+      "default": "2",
+      "fieldname": "callyzer_sync_lookback_days",
+      "fieldtype": "Int",
+      "label": "Callyzer Sync Lookback Days"
+    },
+    {
+      "default": "1",
+      "fieldname": "call_due_after_days",
+      "fieldtype": "Int",
+      "label": "Call Due After Days"
+    },
+    {
+      "fieldname": "whatsapp_section",
+      "fieldtype": "Section Break",
+      "label": "WhatsApp"
+    },
+    {
+      "default": "Thank you for buying from us. We appreciate your business.",
+      "fieldname": "thank_you_message",
+      "fieldtype": "Small Text",
+      "label": "Thank You Message"
+    },
+    {
+      "fieldname": "csat_form_url",
+      "fieldtype": "Data",
+      "label": "CSAT Form URL"
+    },
+    {
+      "fieldname": "nps_form_url",
+      "fieldtype": "Data",
+      "label": "NPS Form URL"
+    },
+    {
+      "fieldname": "journey_section",
+      "fieldtype": "Section Break",
+      "label": "Post-Purchase Journeys"
+    },
+    {
+      "default": "1",
+      "fieldname": "csat_after_days",
+      "fieldtype": "Int",
+      "label": "Send CSAT After Days"
+    },
+    {
+      "default": "7",
+      "fieldname": "nps_after_days",
+      "fieldtype": "Int",
+      "label": "Send NPS After Days"
+    },
+    {
+      "fieldname": "recurring_sale_section",
+      "fieldtype": "Section Break",
+      "label": "Recurring Sales"
+    },
+    {
+      "default": "1",
+      "fieldname": "enable_recurring_sale_prompt",
+      "fieldtype": "Check",
+      "label": "Ask Sales User To Create Recurring Sale"
+    },
+    {
+      "default": "1",
+      "fieldname": "enable_recurring_sale_reminders",
+      "fieldtype": "Check",
+      "label": "Enable Recurring Sale Reminders"
+    },
+    {
+      "fieldname": "public_response_base_url",
+      "fieldtype": "Data",
+      "label": "Public Response Base URL",
+      "description": "Optional public URL for customer button links, for example https://care.example.com/customer-care-renewal. Leave blank to use this Frappe site's public web route."
+    },
+    {
+      "default": "45",
+      "fieldname": "renewal_token_expiry_days",
+      "fieldtype": "Int",
+      "label": "Renewal Link Expiry Days"
+    },
+    {
+      "default": "14",
+      "fieldname": "remind_me_later_days",
+      "fieldtype": "Int",
+      "label": "Remind Me Later Days"
+    },
+    {
+      "default": "WhatsApp",
+      "fieldname": "default_recurring_notification_channel",
+      "fieldtype": "Select",
+      "label": "Default Notification Channel",
+      "options": "WhatsApp\nSMS\nBoth\nInternal Only"
+    },
+    {
+      "default": "1",
+      "fieldname": "create_quotation_on_yes_response",
+      "fieldtype": "Check",
+      "label": "Create Quotation On Yes Response"
+    },
+    {
+      "default": "1",
+      "fieldname": "copy_source_invoice_taxes",
+      "fieldtype": "Check",
+      "label": "Copy Source Invoice Taxes"
+    },
+    {
+      "default": "1",
+      "fieldname": "copy_source_invoice_pricing",
+      "fieldtype": "Check",
+      "label": "Copy Source Invoice Pricing Context"
+    },
+    {
+      "fieldname": "default_sales_user",
+      "fieldtype": "Link",
+      "label": "Default Sales User",
+      "options": "User"
+    },
+    {
+      "default": "90",
+      "fieldname": "recurring_sale_default_period_days",
+      "fieldtype": "Int",
+      "label": "Default Replacement Period Days"
+    },
+    {
+      "default": "14",
+      "fieldname": "recurring_sale_default_notify_before_days",
+      "fieldtype": "Int",
+      "label": "Default Notify Before Days"
+    },
+    {
+      "default": "Hello {customer_name}, it may be time to replace {item_name}. Would you like us to help you order again?",
+      "fieldname": "recurring_sale_message",
+      "fieldtype": "Small Text",
+      "label": "Recurring Sale Message"
+    },
+    {
+      "fieldname": "renewal_sequence",
+      "fieldtype": "Table",
+      "label": "Renewal Reminder Sequence",
+      "options": "Customer Care Renewal Sequence"
+    },
+    {
+      "fieldname": "service_contract_section",
+      "fieldtype": "Section Break",
+      "label": "Service Contracts"
+    },
+    {
+      "default": "1",
+      "fieldname": "enable_service_contract_reminders",
+      "fieldtype": "Check",
+      "label": "Enable Service Contract Reminders"
+    },
+    {
+      "default": "30",
+      "fieldname": "service_contract_default_notice_days",
+      "fieldtype": "Int",
+      "label": "Default Renewal Notice Days"
+    },
+    {
+      "default": "90",
+      "fieldname": "service_contract_default_review_days",
+      "fieldtype": "Int",
+      "label": "Default Contract Review Days"
+    },
+    {
+      "default": "Hello {customer_name}, your service contract for {contract_name} is coming up for renewal on {end_date}.",
+      "fieldname": "service_contract_message",
+      "fieldtype": "Small Text",
+      "label": "Service Contract Renewal Message"
+    },
+    {
+      "fieldname": "default_service_contract_owner",
+      "fieldtype": "Link",
+      "label": "Default Service Contract Owner",
+      "options": "User"
+    },
+    {
+      "fieldname": "sla_section",
+      "fieldtype": "Section Break",
+      "label": "SLA Tracking"
+    },
+    {
+      "default": "1",
+      "fieldname": "enable_sla_tracking",
+      "fieldtype": "Check",
+      "label": "Enable SLA Tracking"
+    },
+    {
+      "default": "4",
+      "fieldname": "default_sla_response_hours",
+      "fieldtype": "Float",
+      "label": "Default SLA Response Hours"
+    },
+    {
+      "default": "24",
+      "fieldname": "default_sla_resolution_hours",
+      "fieldtype": "Float",
+      "label": "Default SLA Resolution Hours"
+    },
+    {
+      "default": "1",
+      "fieldname": "sla_warning_before_hours",
+      "fieldtype": "Float",
+      "label": "SLA Warning Before Hours"
+    }
+  ],
+  "issingle": 1,
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Settings",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "Customer Care Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

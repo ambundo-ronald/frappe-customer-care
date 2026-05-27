@@ -1,0 +1,27 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["import_type", "status", "source_file", "processed_rows", "failed_rows", "log"],
+  "fields": [
+    {"fieldname": "import_type", "fieldtype": "Select", "in_list_view": 1, "label": "Import Type", "options": "Replacement Rules\nService Contracts\nCustomer Preferences\nCallyzer History", "reqd": 1},
+    {"default": "Pending", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Pending\nProcessing\nCompleted\nFailed"},
+    {"fieldname": "source_file", "fieldtype": "Attach", "in_list_view": 1, "label": "Source CSV File"},
+    {"default": "0", "fieldname": "processed_rows", "fieldtype": "Int", "label": "Processed Rows", "read_only": 1},
+    {"default": "0", "fieldname": "failed_rows", "fieldtype": "Int", "label": "Failed Rows", "read_only": 1},
+    {"fieldname": "log", "fieldtype": "Long Text", "label": "Log", "read_only": 1}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Import Job",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

@@ -1,0 +1,46 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "enabled",
+    "policy_name",
+    "applies_to",
+    "priority",
+    "customer_group",
+    "contract_type",
+    "response_hours",
+    "resolution_hours",
+    "warning_before_hours",
+    "assigned_to"
+  ],
+  "fields": [
+    {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "label": "Enabled"},
+    {"fieldname": "policy_name", "fieldtype": "Data", "in_list_view": 1, "label": "Policy Name", "reqd": 1},
+    {"fieldname": "applies_to", "fieldtype": "Select", "in_list_view": 1, "label": "Applies To", "options": "Issue\nFollow Up\nFeedback\nMissed Call\nService Contract\nRecurring Sale\nProject"},
+    {"fieldname": "priority", "fieldtype": "Select", "in_list_view": 1, "label": "Priority", "options": "\nLow\nMedium\nHigh\nUrgent"},
+    {"fieldname": "customer_group", "fieldtype": "Link", "label": "Customer Group", "options": "Customer Group"},
+    {"fieldname": "contract_type", "fieldtype": "Select", "label": "Contract Type", "options": "\nService\nMaintenance\nWarranty\nSupport\nSLA\nOther"},
+    {"default": "4", "fieldname": "response_hours", "fieldtype": "Float", "in_list_view": 1, "label": "Response Hours"},
+    {"default": "24", "fieldname": "resolution_hours", "fieldtype": "Float", "in_list_view": 1, "label": "Resolution Hours"},
+    {"default": "1", "fieldname": "warning_before_hours", "fieldtype": "Float", "label": "Warning Before Hours"},
+    {"fieldname": "assigned_to", "fieldtype": "Link", "label": "Default Assignee", "options": "User"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care SLA Policy",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent"},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "title_field": "policy_name"
+}
+

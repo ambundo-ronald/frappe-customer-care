@@ -1,0 +1,30 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["recurring_sale", "item_code", "sequence_step", "sent_on", "channel", "status"],
+  "fields": [
+    {"fieldname": "recurring_sale", "fieldtype": "Link", "in_list_view": 1, "label": "Recurring Sale", "options": "Customer Care Recurring Sale", "reqd": 1},
+    {"fieldname": "item_code", "fieldtype": "Link", "in_list_view": 1, "label": "Item Code", "options": "Item"},
+    {"fieldname": "sequence_step", "fieldtype": "Data", "in_list_view": 1, "label": "Sequence Step"},
+    {"fieldname": "sent_on", "fieldtype": "Date", "in_list_view": 1, "label": "Sent On"},
+    {"fieldname": "channel", "fieldtype": "Data", "label": "Channel"},
+    {"fieldname": "status", "fieldtype": "Data", "label": "Status"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Recurring Reminder Log",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent"},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Viewer"}
+  ],
+  "sort_field": "sent_on",
+  "sort_order": "DESC"
+}
+

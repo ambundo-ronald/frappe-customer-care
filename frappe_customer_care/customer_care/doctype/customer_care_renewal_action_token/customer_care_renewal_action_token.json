@@ -1,0 +1,30 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["token", "recurring_sale", "item_code", "action", "status", "expires_on", "used_on"],
+  "fields": [
+    {"fieldname": "token", "fieldtype": "Data", "in_list_view": 1, "label": "Token", "reqd": 1, "unique": 1},
+    {"fieldname": "recurring_sale", "fieldtype": "Link", "in_list_view": 1, "label": "Recurring Sale", "options": "Customer Care Recurring Sale", "reqd": 1},
+    {"fieldname": "item_code", "fieldtype": "Link", "in_list_view": 1, "label": "Item Code", "options": "Item"},
+    {"fieldname": "action", "fieldtype": "Select", "in_list_view": 1, "label": "Action", "options": "yes\nlater\nno", "reqd": 1},
+    {"default": "Open", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Open\nUsed\nExpired"},
+    {"fieldname": "expires_on", "fieldtype": "Datetime", "label": "Expires On"},
+    {"fieldname": "used_on", "fieldtype": "Datetime", "label": "Used On"}
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "module": "Customer Care",
+  "name": "Customer Care Renewal Action Token",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+    {"email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Agent"},
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Customer Care Manager", "share": 1, "write": 1}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}
+

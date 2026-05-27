@@ -1,0 +1,326 @@
+{
+  "charts": [],
+  "content": "[{\"id\":\"header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Customer Care</span>\",\"col\":12}},{\"id\":\"contacts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer Care Contact\",\"col\":3}},{\"id\":\"calls\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer Care Call Log\",\"col\":3}},{\"id\":\"alerts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer Care Alert\",\"col\":3}},{\"id\":\"feedback\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer Care Feedback\",\"col\":3}}]",
+  "creation": "2026-05-27 00:00:00.000000",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "phone-call",
+  "idx": 0,
+  "indicator_color": "blue",
+  "is_hidden": 0,
+  "label": "Customer Care",
+  "links": [
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Care Command Center",
+      "link_to": "care-command-center",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Setup",
+      "link_to": "customer-care-setup",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Reports",
+      "link_to": "customer-care-reports",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Dashboard",
+      "link_to": "customer-care-dashboard",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Renewals",
+      "link_to": "customer-care-renewals",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Contact",
+      "link_to": "Customer Care Contact",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Call Log",
+      "link_to": "Customer Care Call Log",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Alert",
+      "link_to": "Customer Care Alert",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Feedback",
+      "link_to": "Customer Care Feedback",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Follow Up",
+      "link_to": "Customer Care Follow Up",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Journey Step",
+      "link_to": "Customer Care Journey Step",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Note",
+      "link_to": "Customer Care Note",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Recurring Sale",
+      "link_to": "Customer Care Recurring Sale",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Automation Rule",
+      "link_to": "Customer Care Automation Rule",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Assignment Rule",
+      "link_to": "Customer Care Assignment Rule",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Import Job",
+      "link_to": "Customer Care Import Job",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care SLA",
+      "link_to": "customer-care-sla",
+      "link_type": "Page",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care SLA Tracker",
+      "link_to": "Customer Care SLA Tracker",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care SLA Policy",
+      "link_to": "Customer Care SLA Policy",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Service Contract",
+      "link_to": "Customer Care Service Contract",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Replacement Rule",
+      "link_to": "Customer Care Replacement Rule",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    },
+    {
+      "hidden": 0,
+      "is_query_report": 0,
+      "label": "Customer Care Settings",
+      "link_to": "Customer Care Settings",
+      "link_type": "DocType",
+      "onboard": 0,
+      "type": "Link"
+    }
+  ],
+  "modified": "2026-05-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Customer Care",
+  "name": "Customer Care",
+  "owner": "Administrator",
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [
+    {
+      "color": "Blue",
+      "label": "Care Command Center",
+      "link_to": "care-command-center",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Grey",
+      "label": "Customer Care Setup",
+      "link_to": "customer-care-setup",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Blue",
+      "label": "Customer Care Reports",
+      "link_to": "customer-care-reports",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Blue",
+      "label": "Customer Care Dashboard",
+      "link_to": "customer-care-dashboard",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Yellow",
+      "label": "Customer Care Renewals",
+      "link_to": "customer-care-renewals",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Red",
+      "label": "Customer Care SLA",
+      "link_to": "customer-care-sla",
+      "stats_filter": "[]",
+      "type": "Page"
+    },
+    {
+      "color": "Blue",
+      "doc_view": "List",
+      "label": "Customer Care Contact",
+      "link_to": "Customer Care Contact",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Green",
+      "doc_view": "List",
+      "label": "Customer Care Call Log",
+      "link_to": "Customer Care Call Log",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Red",
+      "doc_view": "List",
+      "label": "Customer Care Alert",
+      "link_to": "Customer Care Alert",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Purple",
+      "doc_view": "List",
+      "label": "Customer Care Feedback",
+      "link_to": "Customer Care Feedback",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Orange",
+      "doc_view": "List",
+      "label": "Customer Care Follow Up",
+      "link_to": "Customer Care Follow Up",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Yellow",
+      "doc_view": "List",
+      "label": "Customer Care Recurring Sale",
+      "link_to": "Customer Care Recurring Sale",
+      "stats_filter": "[]",
+      "type": "DocType"
+    },
+    {
+      "color": "Green",
+      "doc_view": "List",
+      "label": "Customer Care Service Contract",
+      "link_to": "Customer Care Service Contract",
+      "stats_filter": "[]",
+      "type": "DocType"
+    }
+  ],
+  "title": "Customer Care"
+}
